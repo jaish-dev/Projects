@@ -32,3 +32,7 @@ project/ ├── AI/ML/ ├── Java/ ├── JavaScript/ ├── TypeSc
 ---
 
 Feel free to explore, fork, and contribute!
+
+
+## New Project
+- `travel-platform-backend/` - Spring Boot backend foundation for B2B travel agency workflows.
