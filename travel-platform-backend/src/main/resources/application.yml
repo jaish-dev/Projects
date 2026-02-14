@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: travel-platform-backend
+server:
+  port: 8080
+
+zinigo:
+  integrations:
+    payment-gateway: enabled
+    notifications:
+      sms-provider: DLT
+      email-provider: SMTP
+    maps-provider: google-maps
+    suppliers:
+      - mmt
+      - easemytrip
